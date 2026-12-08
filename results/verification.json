@@ -1,0 +1,12 @@
+{
+  "words": 10392,
+  "rr_interval": 10392,
+  "run_contraction": 10392,
+  "run_bound": 10392,
+  "prefix_checks": 238317,
+  "prefix_certificates": 1143,
+  "full_read": 31176,
+  "binomial_exact_checks": 4985,
+  "reader_budget": 40,
+  "experiment_rows": 3200
+}

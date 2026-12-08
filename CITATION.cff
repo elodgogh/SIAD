@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Anonymous review copy. Cite the associated manuscript when bibliographic details become available."
+title: "SIAD: Information-Efficient Cache Policy Selection: Query Complexity and Adaptive Certification"
+type: software
+version: v1.0.0
+authors:
+  - name: Anonymous
+preferred-citation:
+  type: unpublished
+  title: "Information-Efficient Cache Policy Selection: Query Complexity and Adaptive Certification"
+  authors:
+    - name: Anonymous
+  notes: "Unpublished manuscript; anonymous submission."

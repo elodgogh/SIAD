@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "Information-Efficient Cache Policy Selection: Query Complexity and Adaptive Certification",
+  "author": {
+    "@type": "Person",
+    "name": "Anonymous"
+  },
+  "creativeWorkStatus": "Unpublished manuscript under preparation for submission",
+  "keywords": [
+    "Algorithm selection",
+    "Query complexity",
+    "Cache replacement",
+    "Random replacement",
+    "Adaptive certification",
+    "Hard budget"
+  ],
+  "associatedMedia": {
+    "@type": "SoftwareSourceCode",
+    "name": "SIAD",
+    "version": "v1.0.0"
+  }
+}

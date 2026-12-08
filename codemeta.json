@@ -1,0 +1,31 @@
+{
+  "@context": "https://w3id.org/codemeta/3.1",
+  "@type": "SoftwareSourceCode",
+  "name": "SIAD: Information-Efficient Cache Policy Selection: Query Complexity and Adaptive Certification",
+  "version": "v1.0.0",
+  "description": "Synthetic experiments and exact finite checks for hard-budget positional-query selection between LRU and random replacement.",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Anonymous"
+    }
+  ],
+  "programmingLanguage": "Python",
+  "runtimePlatform": "Python 3.13.5 (tested environment)",
+  "keywords": [
+    "Algorithm selection",
+    "Query complexity",
+    "Cache replacement",
+    "Random replacement",
+    "Adaptive certification",
+    "Hard budget"
+  ],
+  "referencePublication": {
+    "@type": "ScholarlyArticle",
+    "name": "Information-Efficient Cache Policy Selection: Query Complexity and Adaptive Certification",
+    "author": {
+      "@type": "Person",
+      "name": "Anonymous"
+    }
+  }
+}

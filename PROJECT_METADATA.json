@@ -1,0 +1,20 @@
+{
+  "name": "SIAD",
+  "title": "Information-Efficient Cache Policy Selection: Query Complexity and Adaptive Certification",
+  "version": "v1.0.0",
+  "status": "anonymous submission; unpublished",
+  "description": "Synthetic experiments and exact finite checks for hard-budget positional-query selection between LRU and random replacement.",
+  "keywords": [
+    "Algorithm selection",
+    "Query complexity",
+    "Cache replacement",
+    "Random replacement",
+    "Adaptive certification",
+    "Hard budget"
+  ],
+  "authors": [
+    "Anonymous"
+  ],
+  "python_tested": "3.13.5",
+  "license_status": "No open-source license granted; review copy"
+}
